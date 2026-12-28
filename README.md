@@ -24,7 +24,7 @@ pip install -r requirements.txt
 ```powershell
 python main.py
 ```
-Then choose **2** (press Enter to accept the defaults), **6** (compare strategies), **7** (optimize), **8** (material balance), **9** (validation), **10** (graphs) and **11** (export). A full transcript of this run is in `results/sample_run_output.txt`.
+Then choose **2** (press Enter to accept the defaults), **6** (compare strategies), **7** (optimize), **8** (material balance), **9** (validation), **10** (graphs) and **11** (export). The `results/` folder (graphs and tables) is created automatically the first time you run the program.
 
 ## Key results (default case, 28 May 2024, Islamabad)
 
@@ -299,10 +299,9 @@ Final Project/
 │   └── optimization.py   scenario_comparison.py   validation.py
 ├── visualization/
 │   └── graphs.py
-└── results/
+└── results/                      created when the program runs
     ├── tables/                   exported CSV results
-    ├── graphs/                   saved PNG graphs
-    └── sample_run_output.txt     full terminal transcript of the default case
+    └── graphs/                   saved PNG graphs
 ```
 
 `data_loader.py` and `economic_assumptions.csv` were added to the suggested structure so that CSV validation is written only once and non-tariff economic inputs are kept separate from the official tariff.
