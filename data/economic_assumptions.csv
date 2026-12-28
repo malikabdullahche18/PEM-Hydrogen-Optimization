@@ -1,0 +1,7 @@
+parameter,value,unit,data_type,source
+water_price_pkr_per_1000_gal,480,PKR/1000 imperial gallons,assumption (proxy tariff),S7
+solar_marginal_cost_pkr_kwh,0,PKR/kWh,assumption,A
+om_cost_pkr_per_kg_h2,0,PKR/kg H2,assumption (excluded by default),A
+pv_area_m2_default,8000,m2,assumption,A
+pv_efficiency_default,0.21,fraction,assumption,A
+pv_performance_ratio_default,0.80,fraction,assumption,A
