@@ -1,0 +1,29 @@
+parameter,value,unit,data_type,source
+manufacturer,Cummins Inc. (Hydrogenics),-,reference,S1
+model,HyLYZER-250,-,reference,S1
+technology,PEM,-,reference,S1
+rated_h2_production_nm3_h,250,Nm3/h,reference,S1
+rated_h2_production_kg_day,539,kg/day,reference,S1
+min_load_fraction,0.05,fraction of rated,reference,S1
+max_load_fraction,1.00,fraction of rated,reference,S1
+stack_dc_sec_low_kwh_kg,40,kWh/kg H2,reference,S1
+stack_dc_sec_high_kwh_kg,48,kWh/kg H2,reference,S1
+system_sec_max_kwh_kg,55,kWh/kg H2,reference,S1
+h2_delivery_pressure_barg,30,barg,reference,S1
+h2_purity_percent,99.998,%,reference,S1
+rectifier_efficiency,0.97,fraction,reference,S1
+rectifier_rating_mva,1.7,MVA,reference,S1
+aux_installed_power_kva,125,kVA,reference,S1
+demin_water_l_per_nm3,0.8,L/Nm3 H2,reference,S1
+potable_water_low_l_per_nm3,1.2,L/Nm3 H2,reference,S1
+potable_water_high_l_per_nm3,1.5,L/Nm3 H2,reference,S1
+ambient_temp_min_c,-20,degC,reference,S1
+ambient_temp_max_c,40,degC,reference,S1
+faraday_efficiency,0.99,fraction,assumption,A
+number_of_cells,300,cells,assumption,A
+rated_current_density_a_cm2,2.0,A/cm2,assumption,A
+operating_temperature_c,60,degC,assumption,A
+stack_temp_min_c,40,degC,assumption,A
+stack_temp_max_c,80,degC,assumption,A
+anode_pressure_bar_abs,1.0,bar(a),assumption,A
+charge_transfer_coefficient,0.5,-,assumption,A
