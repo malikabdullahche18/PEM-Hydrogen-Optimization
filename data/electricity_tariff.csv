@@ -1,0 +1,17 @@
+parameter,value,unit,data_type,source
+tariff_category,B-3 Industrial (loads up to 5000 kW at 11/33 kV) Time-of-Use,-,reference,S5
+distribution_company,IESCO (Islamabad Electric Supply Company),-,reference,S5
+notification,S.R.O. No. 279(I)/2026 (February 2026),-,reference,S5
+peak_rate_pkr_kwh,35.68,PKR/kWh,reference,S5
+offpeak_rate_pkr_kwh,23.67,PKR/kWh,reference,S5
+fixed_charge_pkr_kw_month,1250,PKR/kW/month,reference,S5
+fixed_charge_min_fraction_of_sanctioned_load,0.25,fraction,reference,S5
+peak_start_hour_dec_feb,17,hour (local),reference,S6
+peak_end_hour_dec_feb,21,hour (local),reference,S6
+peak_start_hour_mar_may,18,hour (local),reference,S6
+peak_end_hour_mar_may,22,hour (local),reference,S6
+peak_start_hour_jun_aug,19,hour (local),reference,S6
+peak_end_hour_jun_aug,23,hour (local),reference,S6
+peak_start_hour_sep_nov,18,hour (local),reference,S6
+peak_end_hour_sep_nov,22,hour (local),reference,S6
+billing_days_per_month,30,days,assumption,A
