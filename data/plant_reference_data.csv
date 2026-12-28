@@ -1,0 +1,18 @@
+parameter,value,unit,data_type,source
+plant_name,Energiepark Mainz,-,reference,S2
+location,"Mainz (Hechtsheim), Germany",-,reference,S2
+technology,PEM electrolysis (3 x Siemens SILYZER 200),-,reference,S2
+number_of_stacks,3,units,reference,S2
+continuous_power_per_unit_mw,1.3,MW,rated,S2
+peak_power_per_unit_mw,2.1,MW,rated,S2
+total_peak_power_mw,6.3,MW,rated,S2
+h2_output_pressure_mpa,3.5,MPa,rated,S2
+h2_storage_kg,1000,kg,rated,S2
+target_annual_output_t,200,t/year,planned target,S2
+sep2015_power_consumption_mwh,432.5,MWh,measured,S2
+sep2015_trailer_h2_t,6.51,t,measured,S2
+sep2015_storage_difference_kg,10.1,kg,measured,S2
+sep2015_h2_nm3,72526,Nm3,reported (derived by plant team),S2
+sep2015_h2_hhv_mwh,256.9,MWh,reported (derived by plant team),S2
+sep2015_utilization_factor_hhv,0.594,fraction,reported (derived by plant team),S2
+sep2015_operating_hours,146,h,measured,S2
